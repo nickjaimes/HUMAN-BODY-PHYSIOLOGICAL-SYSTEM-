@@ -411,3 +411,12 @@ Welcome to the Age of Digital Organisms.
 Powered by DeepSeek AI Research Technology
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. The Digital Organism: A Physiological Blueprint for System Design`
+2. `2. COMPREHENSIVE DEEP DIVE: THE BIO-INSPIRED DIGITAL ORGANISM ARCHITECTURE`
+3. `3. ULTRA DEEP DIVE: THE DIGITAL ORGANISM ARCHITECTURE`
+4. `4. COMPREHENSIVE WHITEPAPER`
